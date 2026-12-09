@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Web制作のポートフォリオ</title>
+<style>
+:root{--ink:#1f2a33;--sub:#5d6a74;--accent:#2f6fb3;--soft:#f4f7fa;--line:#e1e7ec}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.85;letter-spacing:.03em}
+h1,h2,h3,p{word-break:auto-phrase}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin-left:auto;margin-right:auto;padding:0 20px}
+header{padding:56px 0 40px;background:var(--soft)}
+header h1{font-size:34px;margin:0 0 12px;line-height:1.5}
+header p{margin:0;color:var(--sub);max-width:760px}
+header p.sys{margin-top:10px;font-size:14px;background:#fff;border-left:3px solid var(--accent);padding:8px 14px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px 14px;font-size:14px}
+section{padding:56px 0}
+h2{font-size:24px;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.work{display:block;text-decoration:none;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;transition:box-shadow .2s}
+.work:hover{box-shadow:0 6px 20px rgba(20,40,60,.12)}
+.work .th{aspect-ratio:16/10;overflow:hidden;background:var(--soft);border-bottom:1px solid var(--line)}
+.work .th img{width:100%;height:100%;object-fit:cover;object-position:top}
+.work .tx{padding:18px 20px 20px}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:4px;padding:1px 8px;margin-bottom:6px;background:#e8f0f9;color:var(--accent)}
+.tag.re{background:#fdf0e3;color:#b45f12}
+.work h3{font-size:18px;margin:0 0 6px}
+.work p{margin:0;font-size:14px;color:var(--sub)}
+.how{background:var(--soft)}
+.hgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.hgrid div{background:#fff;border-radius:10px;padding:22px 24px}
+.hgrid h3{font-size:17px;margin:0 0 6px}
+.hgrid p{margin:0;font-size:14px;color:var(--sub)}
+footer{padding:30px 0;font-size:13px;color:var(--sub);text-align:center}
+@media (max-width:900px){.grid,.hgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.grid,.grid.two,.hgrid{grid-template-columns:minmax(0,1fr)}header h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Web制作のポートフォリオ</h1>
+    <p>ホームページの制作を個人で受けています。このページでは、業種ごとの制作見本と、実際に制作したサイトの再現版をご覧いただけます。</p>
+    <p class="sys">業務システムの開発も行っていますが、システムはお客様の業務内容と密接に結びついており、守秘義務もあるため、このページには掲載していません。</p>
+    <ul class="facts"><li>開発歴 2020年〜</li><li>HTML／CSS／JavaScript</li><li>WordPress・STUDIO</li><li>Python・AWS</li><li>スマートフォン表示に対応</li></ul>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>実際に制作したサイト（再現版）</h2>
+    <p class="lead">守秘のため、社名・連絡先を架空のものに、写真を素材写真に置き換えて、構成とデザインを再現しています。</p>
+    <div class="grid two">
+      <a class="work" href="works/repro-ai/"><div class="th"><img src="img/repro-ai.png" alt="AI開発会社のコーポレートサイトの画面" loading="lazy"></div><div class="tx"><span class="tag re">再現版</span><h3>AI開発会社のコーポレートサイト</h3><p>自治体・企業向けのサービス紹介、事例、導入の進め方、よくある質問までを1ページで案内する構成です。</p></div></a>
+      <a class="work" href="works/repro-group/"><div class="th"><img src="img/repro-group.png" alt="医療系企業グループのサイトの画面" loading="lazy"></div><div class="tx"><span class="tag re">再現版</span><h3>医療系企業グループのサイト</h3><p>グループ各社の紹介とお知らせ、お問い合わせフォームを備えた、落ち着いた印象のサイトです。</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>業種別の制作見本</h2>
+    <p class="lead">店名・料金・連絡先はすべて架空です。各業種のサイトでよく見られる構成を踏まえて作っています。</p>
+    <div class="grid">
+      <a class="work" href="works/gym/"><div class="th"><img src="img/gym.png" alt="パーソナルジムのサイトの画面" loading="lazy"></div><div class="tx"><span class="tag">制作見本</span><h3>パーソナルジム</h3><p>料金を早い位置に置き、体験予約のボタンをスマートフォンの画面下に固定しています。</p></div></a>
+      <a class="work" href="works/salon/"><div class="th"><img src="img/salon.png" alt="美容サロンのサイトの画面" loading="lazy"></div><div class="tx"><span class="tag">制作見本</span><h3>美容サロン</h3><p>ヘアとまつげ・眉のメニューを並べて比べられるようにし、予約サイトへ案内します。</p></div></a>
+      <a class="work" href="works/company/"><div class="th"><img src="img/company.png" alt="製造業の会社案内サイトの画面" loading="lazy"></div><div class="tx"><span class="tag">制作見本</span><h3>中小企業の会社案内</h3><p>電話番号を右上に置き、事業内容・強み・会社概要・お問い合わせフォームまでを揃えています。</p></div></a>
+      <a class="work" href="works/cafe/"><div class="th"><img src="img/cafe.png" alt="カフェのサイトの画面" loading="lazy"></div><div class="tx"><span class="tag">制作見本</span><h3>カフェ・飲食店</h3><p>営業時間とメニューの価格がすぐ分かるように。お知らせ欄は店主が更新する前提です。</p></div></a>
+      <a class="work" href="works/law/"><div class="th"><img src="img/law.png" alt="司法書士事務所のサイトの画面" loading="lazy"></div><div class="tx"><span class="tag">制作見本</span><h3>士業（司法書士事務所）</h3><p>料金表と相談の流れを明示し、電話とフォームの2つの予約窓口を繰り返し置いています。</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <h2>制作で気をつけていること</h2>
+    <p class="lead">見た目だけでなく、問い合わせや予約につながるかを基準に作ります。</p>
+    <div class="hgrid">
+      <div><h3>業種の慣習に合わせる</h3><p>同じ業種のサイトを事前に調べ、利用者が探す場所に電話番号や料金を置きます。</p></div>
+      <div><h3>スマートフォンで確かめる</h3><p>320px〜1440pxの幅で表示を確かめ、文字のはみ出しや崩れがない状態で納品します。</p></div>
+      <div><h3>公開後も更新しやすく</h3><p>お知らせやメニューなど、よく変わる部分はご自身で更新できる形をご提案します。</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>このページは、ご依頼を検討される方に向けた限定公開のページです。</footer>
+</body>
+</html>

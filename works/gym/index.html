@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>パーソナルジム STEP ONE（制作見本）</title>
+<style>
+:root{--ink:#1f2933;--sub:#5b6772;--accent:#f26b1d;--accent-d:#d9560c;--navy:#17324d;--bg:#ffffff;--soft:#f5f7f9;--line:#e3e8ec;--on:#ffffff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.8;letter-spacing:.04em}
+h1,h2,h3,.btn,.ttl{word-break:auto-phrase}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.wrap{max-width:1080px;margin-left:auto;margin-right:auto;padding:0 20px}
+.notice{background:var(--navy);color:var(--on);font-size:12px;text-align:center;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-weight:800;font-size:20px;letter-spacing:.08em;color:var(--navy);text-decoration:none;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
+nav a{text-decoration:none}
+.hd-cta{display:flex;align-items:center;gap:14px}
+.hours{font-size:12px;color:var(--sub);line-height:1.4;text-align:right;white-space:nowrap}
+.btn{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:700;border-radius:999px;padding:12px 26px;white-space:nowrap}
+.btn:hover{background:var(--accent-d)}
+.btn.lg{font-size:18px;padding:16px 40px}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.hero{background:linear-gradient(180deg,#fff6ef 0%,#ffffff 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero .lead{color:var(--accent);font-weight:700;margin:0 0 8px}
+.hero h1{font-size:44px;line-height:1.4;margin:0 0 18px;letter-spacing:.06em;color:var(--navy)}
+.hero p{margin:0 0 26px;color:var(--sub)}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;padding:0;list-style:none}
+.badges li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 14px;font-size:14px;font-weight:700}
+.badges b{color:var(--accent)}
+section{padding:80px 0}
+section.alt{background:var(--soft)}
+.sec-h{text-align:center;font-size:36px;letter-spacing:.06em;margin:0 0 14px;color:var(--navy)}
+.sec-lead{text-align:center;color:var(--sub);margin:0 auto 44px;max-width:none}
+.worry{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:end}
+.bubble{position:relative;background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px 20px;font-weight:700;text-align:center}
+.bubble:after{content:"";position:absolute;left:50%;bottom:-12px;transform:translateX(-50%) rotate(45deg);width:20px;height:20px;background:#fff;border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
+.worry .who{display:flex;justify-content:center;margin-top:18px}
+.answer{text-align:center;margin-top:36px;font-size:22px;font-weight:800;color:var(--navy)}
+.answer em{font-style:normal;color:var(--accent)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{background:#fff;border-radius:16px;padding:28px 26px;box-shadow:0 2px 0 var(--line)}
+.card .pic{height:120px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card .pic svg{height:120px;width:auto}
+.card .ttl{font-size:13px;color:var(--accent);font-weight:800;margin:0 0 4px}
+.card h3{font-size:21px;margin:0 0 10px;color:var(--navy)}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:24px}
+.plan{border:2px solid var(--line);border-radius:16px;padding:28px 24px;text-align:center;background:#fff}
+.plan.rec{border-color:var(--accent);position:relative}
+.plan.rec:before{content:"いちばん人気";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:3px 14px;white-space:nowrap}
+.plan h3{margin:0 0 6px;font-size:20px;color:var(--navy)}
+.plan .num{font-size:36px;font-weight:800;color:var(--accent);letter-spacing:.02em;white-space:nowrap}
+.plan .num small{font-size:14px;color:var(--sub);font-weight:400}
+.plan ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px;color:var(--sub)}
+.price-note{text-align:center;font-size:14px;color:var(--sub)}
+.price-note b{color:var(--ink)}
+.trial{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:var(--navy);color:#fff;border-radius:18px;padding:30px 36px;margin-top:40px}
+.trial h3{margin:0 0 4px;font-size:24px}
+.trial p{margin:0;opacity:.9}
+.trainer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.tr{display:grid;grid-template-columns:140px minmax(0,1fr);gap:22px;background:#fff;border-radius:16px;padding:24px}
+.tr svg{height:150px;width:auto}
+.tr h3{margin:0;font-size:20px;color:var(--navy)}
+.tr .role{font-size:13px;color:var(--accent);font-weight:700;margin:0 0 8px}
+.tr p{margin:0;font-size:15px;color:var(--sub)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 18px}
+.steps .st{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:2px 10px;margin-bottom:8px}
+.steps h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+.steps p{margin:0;font-size:14px;color:var(--sub)}
+.faq{max-width:820px;margin-left:auto;margin-right:auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;word-break:auto-phrase;padding-right:28px;position:relative}
+.faq summary:before{content:"Q";color:var(--accent);margin-right:10px;font-weight:800}
+.faq summary:after{content:"+";position:absolute;right:4px;top:0;color:var(--accent);font-size:20px}
+.faq details[open] summary:after{content:"−"}
+.faq p{margin:10px 0 0;color:var(--sub);word-break:auto-phrase}
+.access{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.access table{width:100%;border-collapse:collapse;font-size:15px}
+.access th,.access td{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left;vertical-align:top}
+.access th{width:28%;color:var(--navy);white-space:nowrap}
+.map{background:#eef2f5;border-radius:16px;padding:20px}
+.map svg{width:100%;height:auto}
+.map p{margin:10px 0 0;font-size:13px;color:var(--sub)}
+.cta-band{background:var(--accent);color:#fff;text-align:center;padding:56px 0}
+.cta-band h2{margin:0 0 10px;font-size:30px}
+.cta-band p{margin:0 0 24px}
+.cta-band .btn{background:#fff;color:var(--accent)}
+footer{background:var(--navy);color:#cfd8e0;font-size:13px;padding:28px 0 90px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fix{display:none}
+@media (max-width:900px){nav{display:none}.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:32px}.feat,.price-grid,.worry{grid-template-columns:minmax(0,1fr)}.trainer{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.access{grid-template-columns:minmax(0,1fr)}.trial{grid-template-columns:minmax(0,1fr);text-align:center}}
+@media (max-width:700px){.hours{display:none}.hd .btn{display:none}.sec-h{font-size:25px}section{padding:56px 0}.fix{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px;background:rgba(255,255,255,.96);border-top:1px solid var(--line)}.fix a{flex:1 1 auto;text-align:center;padding:12px 8px;font-size:15px}.tr{grid-template-columns:minmax(0,1fr);text-align:center}.tr svg{margin:0 auto}.steps{grid-template-columns:minmax(0,1fr)}footer{padding-bottom:110px}}
+.hero-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block}
+.card .pic{height:auto;aspect-ratio:4/3;margin:-28px -26px 18px;overflow:hidden;border-radius:16px 16px 0 0}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.tr img{width:140px;height:175px;object-fit:cover;border-radius:12px}
+.bubble:after{display:none}
+@media (max-width:700px){.tr img{margin:0 auto}}
+</style>
+</head>
+<body>
+<div class="notice">このサイトは制作見本です。店舗名・料金・連絡先はすべて架空のものです。</div>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top">STEP <span>ONE</span></a>
+    <nav><ul><li><a href="#feature">特徴</a></li><li><a href="#price">料金</a></li><li><a href="#trainer">トレーナー</a></li><li><a href="#flow">体験の流れ</a></li><li><a href="#access">アクセス</a></li></ul></nav>
+    <div class="hd-cta"><div class="hours">営業時間 6:00〜22:00<br>年中無休（年末年始を除く）</div><a class="btn" href="#trial">体験を予約する</a></div>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="lead">運動が初めての方のためのパーソナルジム</p>
+      <h1>何から始めればいいか、<br>一緒に決めるところから</h1>
+      <p>仕事帰りでも、出勤前でも通えるように、朝6時から夜22時まで営業しています。トレーニングの日以外も、毎日の食事をLINEで見て、続けられる量と内容をご提案します。</p>
+      <ul class="badges"><li>体験 <b>60分 3,000円</b></li><li><b>朝6時〜夜22時</b> 営業</li><li>食事サポート <b>毎日</b></li></ul>
+      <a class="btn lg" href="#trial">60分の体験を予約する</a>
+    </div>
+    <img class="hero-img" src="../../photos/gym-hero.jpg" alt="カウンセリングをするトレーナーと利用者">
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec-h">こんなお悩みはありませんか</h2>
+    <p class="sec-lead">通い始める前に多いご相談です</p>
+    <div class="worry">
+      <div><div class="bubble">ジムに行っても、何をすればいいか分からない</div></div>
+      <div><div class="bubble">仕事が忙しく、決まった時間に通えない</div></div>
+      <div><div class="bubble">食事を変えたいが、自分では続かない</div></div>
+    </div>
+    <p class="answer">STEP ONEは、<em>初めての方が続けられる形</em>を一緒に作ります</p>
+  </div>
+</section>
+
+<section class="alt" id="feature">
+  <div class="wrap">
+    <h2 class="sec-h">STEP ONEの特徴</h2>
+    <p class="sec-lead">運動の習慣がない方を前提に、通い方と食事の両方を支えます</p>
+    <div class="feat">
+      <div class="card">
+        <div class="pic"><img src="../../photos/gym-f1.jpg" alt="明るいジムでトレーニングする様子" loading="lazy"></div>
+        <p class="ttl">特徴1</p><h3>朝6時から夜22時まで</h3>
+        <p>出勤前や仕事帰りに合わせて予約できます。予約はLINEから24時間受け付けています。</p>
+      </div>
+      <div class="card">
+        <div class="pic"><img src="../../photos/gym-f2.jpg" alt="食事をスマートフォンで撮影する様子" loading="lazy"></div>
+        <p class="ttl">特徴2</p><h3>食事は毎日、LINEで</h3>
+        <p>写真を送っていただくと、トレーナーがその日のうちに量と組み合わせをお返しします。</p>
+      </div>
+      <div class="card">
+        <div class="pic"><img src="../../photos/gym-f3.jpg" alt="トレーナーの補助でストレッチをする様子" loading="lazy"></div>
+        <p class="ttl">特徴3</p><h3>初めての方向けの段階的な内容</h3>
+        <p>最初の1か月は、体の動かし方と姿勢から。体力に合わせて少しずつ負荷を上げていきます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <h2 class="sec-h">料金</h2>
+    <p class="sec-lead">入会金と月額のほかに、追加の費用はかかりません（表示はすべて税込）</p>
+    <div class="price-grid">
+      <div class="plan"><h3>月4回</h3><div class="num">29,800円<small>／月</small></div><ul><li>1回50分</li><li>食事サポート付き</li></ul></div>
+      <div class="plan rec"><h3>月8回</h3><div class="num">52,800円<small>／月</small></div><ul><li>1回50分</li><li>食事サポート付き</li></ul></div>
+      <div class="plan"><h3>回数券（10回）</h3><div class="num">79,000円</div><ul><li>有効期限 6か月</li><li>食事サポートは別途</li></ul></div>
+    </div>
+    <p class="price-note">入会金 <b>22,000円</b> ／ ウェア・シューズ・タオルの貸し出し <b>無料</b></p>
+    <div class="trial" id="trial">
+      <div><h3>まずは60分の体験から</h3><p>カウンセリング・体の動きの確認・トレーニング・食事の相談まで。体験 3,000円（当日入会で入会金から差し引きます）</p></div>
+      <a class="btn lg" href="#trial">体験を予約する</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="trainer">
+  <div class="wrap">
+    <h2 class="sec-h">トレーナー紹介</h2>
+    <p class="sec-lead">担当は入会から変わりません</p>
+    <div class="trainer">
+      <div class="tr"><img src="../../photos/gym-t1.jpg" alt="男性トレーナー" loading="lazy"><div><h3>佐藤 健（架空）</h3><p class="role">代表トレーナー</p><p>運動が苦手だった自分の経験から、「最初の1か月を楽しく」を大切にしています。</p></div></div>
+      <div class="tr"><img src="../../photos/gym-t2.jpg" alt="ストレッチをする女性トレーナー" loading="lazy"><div><h3>山本 彩（架空）</h3><p class="role">トレーナー・食事サポート</p><p>無理な制限ではなく、外食やコンビニでも続けられる食べ方をご提案します。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <h2 class="sec-h">体験の流れ</h2>
+    <p class="sec-lead">ご予約から60分で、続け方の見通しまでお伝えします</p>
+    <ol class="steps">
+      <li><span class="st">STEP 1</span><h3>LINEで予約</h3><p>ご希望の日時を選ぶだけで、予約が確定します。</p></li>
+      <li><span class="st">STEP 2</span><h3>カウンセリング</h3><p>生活のリズムと、目標をお伺いします。</p></li>
+      <li><span class="st">STEP 3</span><h3>トレーニング</h3><p>体の動きを確かめながら、30分ほど体を動かします。</p></li>
+      <li><span class="st">STEP 4</span><h3>プランのご提案</h3><p>通う回数と食事の進め方をご提案します。その場で決める必要はありません。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="sec-h">よくあるご質問</h2>
+    <div class="faq">
+      <details open><summary>入会金と月額のほかに費用はかかりますか？</summary><p>かかりません。ウェア・シューズ・タオルは無料でお貸しします。</p></details>
+      <details><summary>運動経験がまったくなくても大丈夫ですか？</summary><p>はい。会員の多くが運動の習慣がない状態から始めています。</p></details>
+      <details><summary>予約の変更はできますか？</summary><p>前日の22時までなら、LINEから無料で変更できます。</p></details>
+      <details><summary>食事制限は厳しいですか？</summary><p>食べてはいけないものは決めません。今の食事を少しずつ整える形でご提案します。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <h2 class="sec-h">アクセス</h2>
+    <div class="access">
+      <table>
+        <tr><th>店名</th><td>パーソナルジム STEP ONE</td></tr>
+        <tr><th>住所</th><td>〒000-0000 東京都みなと台 1-2-3 サンプルビル 3階（架空）</td></tr>
+        <tr><th>最寄り駅</th><td>みなと台駅 東口から徒歩3分（架空）</td></tr>
+        <tr><th>営業時間</th><td>6:00〜22:00（最終受付 21:00）</td></tr>
+        <tr><th>定休日</th><td>年末年始</td></tr>
+        <tr><th>電話</th><td>000-0000-0000（架空）</td></tr>
+      </table>
+      <div class="map">
+        <svg viewBox="0 0 400 240" role="img" aria-label="駅からジムまでの道順の略図"><rect width="400" height="240" rx="12" fill="#eef2f5"/><rect x="0" y="104" width="400" height="26" fill="#ffffff"/><rect x="186" y="0" width="26" height="240" fill="#ffffff"/><rect x="30" y="40" width="110" height="46" rx="6" fill="#17324d"/><text x="85" y="69" fill="#fff" font-size="16" text-anchor="middle">みなと台駅</text><rect x="240" y="150" width="120" height="56" rx="6" fill="#f26b1d"/><text x="300" y="183" fill="#fff" font-size="15" text-anchor="middle">STEP ONE</text><path d="M140 86 L170 117 L199 117 L199 160 L240 178" stroke="#f26b1d" stroke-width="4" fill="none" stroke-dasharray="8 6"/></svg>
+        <p>東口を出て右へ。2つ目の角を左に曲がった右手のビルです。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2>最初の一歩を、60分の体験で</h2>
+    <p>無理な勧誘はいたしません。お気軽にご予約ください。</p>
+    <a class="btn lg" href="#trial">体験を予約する</a>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap"><div>パーソナルジム STEP ONE（架空の店舗）</div><div>制作見本 © 2026</div></div></footer>
+<div class="fix"><a class="btn ghost" href="#price">料金を見る</a><a class="btn" href="#trial">体験を予約する</a></div>
+</body>
+</html>

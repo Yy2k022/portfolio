@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>hair &amp; eye Lull（制作見本）</title>
+<style>
+:root{--ink:#3a302c;--sub:#857a73;--accent:#b5838d;--accent-d:#9c6873;--beige:#f6efe9;--sand:#e9ddd3;--line:#e6dbd2;--on:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.9;letter-spacing:.05em}
+h1,h2,h3,.btn,.menu-name{word-break:auto-phrase}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{max-width:1040px;margin-left:auto;margin-right:auto;padding:0 20px}
+.notice{background:var(--ink);color:#fff;font-size:12px;text-align:center;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{text-decoration:none;line-height:1.2;white-space:nowrap}
+.logo b{display:block;font-size:22px;letter-spacing:.12em;font-weight:600}
+.logo small{font-size:11px;color:var(--sub);letter-spacing:.1em}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px}
+nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;border-radius:4px;padding:12px 28px;font-weight:700;white-space:nowrap}
+.btn:hover{background:var(--accent-d)}
+.btn.line{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.hero{background:var(--beige);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;padding-top:60px;padding-bottom:60px}
+.hero .place{font-size:13px;color:var(--sub);margin:0 0 10px}
+.hero h1{font-size:40px;line-height:1.5;margin:0 0 18px;font-weight:600;letter-spacing:.08em}
+.hero p{color:var(--sub);margin:0 0 28px}
+.hero .two{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:84px 0}
+.sec-h{text-align:center;font-size:34px;font-weight:600;letter-spacing:.1em;margin:0 0 10px}
+.sec-lead{text-align:center;color:var(--sub);margin:0 0 44px}
+.concept{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.cc{background:var(--beige);border-radius:12px;padding:30px}
+.cc svg{height:110px;width:auto;margin:0 auto 18px}
+.cc h3{text-align:center;font-size:21px;font-weight:600;margin:0 0 10px}
+.cc p{margin:0;color:var(--sub);font-size:15px}
+.menu{background:var(--beige)}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.mbox{background:#fff;border-radius:12px;padding:28px 30px}
+.mbox h3{font-size:20px;font-weight:600;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.mrow:last-child{border-bottom:0}
+.menu-name{font-weight:600}
+.menu-name small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.yen{white-space:nowrap;font-weight:700;color:var(--accent-d)}
+.mnote{text-align:center;font-size:13px;color:var(--sub);margin-top:22px}
+.staff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sf{text-align:center}
+.sf .ph{background:var(--beige);border-radius:50%;width:150px;height:150px;margin:0 auto 14px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.sf h3{margin:0;font-size:18px;font-weight:600}
+.sf .role{font-size:13px;color:var(--accent-d);margin:0 0 6px}
+.sf p{margin:0;font-size:14px;color:var(--sub)}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.info table{width:100%;border-collapse:collapse;font-size:15px}
+.info th,.info td{border-bottom:1px solid var(--line);padding:12px 6px;text-align:left;vertical-align:top}
+.info th{width:30%;font-weight:600;white-space:nowrap}
+.inside{background:var(--sand);border-radius:12px;padding:16px}
+.reserve{background:var(--accent);color:#fff;text-align:center;padding:60px 0}
+.reserve h2{font-size:28px;font-weight:600;margin:0 0 8px;letter-spacing:.08em}
+.reserve p{margin:0 0 24px;opacity:.95}
+.reserve .btn{background:#fff;color:var(--accent-d)}
+footer{text-align:center;font-size:12px;color:var(--sub);padding:28px 0 90px}
+.fix{display:none}
+@media (max-width:860px){nav{display:none}.hero .wrap,.concept,.tabs,.info{grid-template-columns:minmax(0,1fr)}.staff{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:30px}.sec-h{font-size:26px}}
+@media (max-width:700px){.hd .btn{display:none}section{padding:60px 0}.fix{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:rgba(255,255,255,.96);border-top:1px solid var(--line)}.fix a{flex:1 1 auto;text-align:center}footer{padding-bottom:100px}}
+.hero-img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.cc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:18px;display:block}
+.sf .ph img{width:100%;height:100%;object-fit:cover}
+.inside img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}
+</style>
+</head>
+<body>
+<div class="notice">このサイトは制作見本です。店舗名・料金・連絡先はすべて架空のものです。</div>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top"><b>Lull</b><small>hair &amp; eye salon</small></a>
+    <nav><ul><li><a href="#concept">コンセプト</a></li><li><a href="#menu">メニュー</a></li><li><a href="#staff">スタッフ</a></li><li><a href="#info">店舗情報</a></li></ul></nav>
+    <a class="btn" href="#reserve">ご予約</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="place">駅から徒歩2分（架空）／ヘア・まつげ・眉の専門サロン</p>
+      <h1>ショートと縮毛矯正、<br>目もとまで一か所で</h1>
+      <p>髪と目もとを同じ日に整えられるサロンです。カット＋カラーは8,000円から。持ちの良さにこだわった技術で、次のご来店まできれいが続くように仕上げます。</p>
+      <div class="two"><a class="btn" href="#reserve">予約サイトで空きを見る</a><a class="btn line" href="#menu">メニューと料金</a></div>
+    </div>
+    <img class="hero-img" src="../../photos/salon-hero.jpg" alt="美容室で髪を仕上げる様子">
+  </div>
+</div>
+
+<section id="concept">
+  <div class="wrap">
+    <h2 class="sec-h">コンセプト</h2>
+    <p class="sec-lead">手頃な価格でも、技術と持ちには妥協しない</p>
+    <div class="concept">
+      <div class="cc">
+        <img src="../../photos/salon-hair.jpg" alt="ストレートアイロンでの施術" loading="lazy">
+        <h3>ヘア</h3>
+        <p>ショートヘアのカットと、縮毛矯正・ストレートが得意です。クセや髪の量に合わせて、ご自宅でも扱いやすい形をご提案します。</p>
+      </div>
+      <div class="cc">
+        <img src="../../photos/salon-eye.jpg" alt="まつげパーマの施術" loading="lazy">
+        <h3>まつげ・眉</h3>
+        <p>まつげパーマ・パリジェンヌ・眉毛WAX・メンズアイブロウに対応。高い技術で、持ちの良さを大切にしています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="sec-h">メニュー＆プライス</h2>
+    <p class="sec-lead">表示は税込です。ロング料金はいただいていません</p>
+    <div class="tabs">
+      <div class="mbox">
+        <h3>ヘア</h3>
+        <div class="mrow"><div class="menu-name">カット<small>シャンプー・ブロー込み</small></div><div class="yen">4,400円</div></div>
+        <div class="mrow"><div class="menu-name">カット＋カラー</div><div class="yen">8,000円</div></div>
+        <div class="mrow"><div class="menu-name">縮毛矯正＋カット<small>前髪のみは 5,500円</small></div><div class="yen">13,200円</div></div>
+        <div class="mrow"><div class="menu-name">トリートメント</div><div class="yen">3,300円</div></div>
+      </div>
+      <div class="mbox">
+        <h3>アイラッシュ・アイブロウ</h3>
+        <div class="mrow"><div class="menu-name">まつげパーマ</div><div class="yen">5,500円</div></div>
+        <div class="mrow"><div class="menu-name">パリジェンヌ</div><div class="yen">6,600円</div></div>
+        <div class="mrow"><div class="menu-name">眉毛WAX＋スタイリング</div><div class="yen">4,950円</div></div>
+        <div class="mrow"><div class="menu-name">メンズアイブロウ</div><div class="yen">4,400円</div></div>
+      </div>
+    </div>
+    <p class="mnote">ヘアとアイを同じ日にご予約いただくと、合計から 550円 お引きします。</p>
+  </div>
+</section>
+
+<section id="staff">
+  <div class="wrap">
+    <h2 class="sec-h">スタッフ</h2>
+    <p class="sec-lead">指名料はいただいていません</p>
+    <div class="staff">
+      <div class="sf"><div class="ph"><img src="../../photos/salon-s1.jpg" alt="スタイリスト" loading="lazy"></div><h3>MIKA（架空）</h3><p class="role">店長・スタイリスト</p><p>ショートヘアと縮毛矯正を担当</p></div>
+      <div class="sf"><div class="ph"><img src="../../photos/salon-s2.jpg" alt="アイリスト" loading="lazy"></div><h3>YUI（架空）</h3><p class="role">アイリスト</p><p>まつげパーマ・パリジェンヌを担当</p></div>
+      <div class="sf"><div class="ph"><img src="../../photos/salon-s3.jpg" alt="アイブロウリスト" loading="lazy"></div><h3>REN（架空）</h3><p class="role">アイブロウリスト</p><p>眉毛WAX・メンズ眉を担当</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="info" style="background:#fff;padding-top:0">
+  <div class="wrap">
+    <h2 class="sec-h">店舗情報・アクセス</h2>
+    <p class="sec-lead">駅の改札を出て、2つ目の角を右です</p>
+    <div class="info">
+      <table>
+        <tr><th>店名</th><td>hair &amp; eye Lull</td></tr>
+        <tr><th>住所</th><td>〒000-0000 大阪府さくら町 2-4-6 サンプルビル 2階（架空）</td></tr>
+        <tr><th>営業時間</th><td>平日 11:00〜20:00／土日祝 10:00〜19:00</td></tr>
+        <tr><th>定休日</th><td>毎週火曜日</td></tr>
+        <tr><th>席数</th><td>ヘア 3席・アイ 2席</td></tr>
+        <tr><th>お支払い</th><td>現金・クレジットカード・QRコード決済</td></tr>
+      </table>
+      <div class="inside">
+        <img src="../../photos/salon-in.jpg" alt="サロンの店内" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="reserve" id="reserve">
+  <div class="wrap">
+    <h2>ご予約</h2>
+    <p>ご予約は予約サイトから24時間受け付けています</p>
+    <a class="btn" href="#reserve">予約サイトで空きを見る</a>
+  </div>
+</div>
+</main>
+<footer>hair &amp; eye Lull（架空の店舗）／制作見本 © 2026</footer>
+<div class="fix"><a class="btn" href="#reserve">予約サイトで空きを見る</a></div>
+</body>
+</html>
